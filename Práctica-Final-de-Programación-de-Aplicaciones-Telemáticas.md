@@ -27,4 +27,7 @@ La página principal de los proveedores tendrá las siguientes funcionalidades:
 * Permite escoger alguno de los pedidos pendientes para empezar a procesarlo. Entonces, el estado del pedido cambia a "en proceso".
 * Confirmar pedido: permite confirmar que un pedido se ha realizado correctamente, cambiando su estado a "realizado".
 
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/assets/123270221/b9643952-f8e4-49d7-a305-045f6bf901af)
+
+
 
