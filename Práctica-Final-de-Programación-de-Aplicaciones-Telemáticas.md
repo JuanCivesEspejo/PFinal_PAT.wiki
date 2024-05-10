@@ -15,5 +15,16 @@ La primera interfaz de usuario de la aplicación consiste en el registro o login
 ![image](https://github.com/JuanCivesEspejo/PFinal_PAT/assets/123270221/73eea86b-548e-4faa-9146-318f253790d6)
 
 ### **Página principal de restaurantes y proveedores**
+Las otras dos interfaces de usuario de las que dispone la aplicación son la página principal de los restaurantes desde la que se pueden hacer pedidos y la página principal de proveedores desde dónde se procesan dichos pedidos. 
+
+La página principal de los restaurantes tendrá las siguientes funcionalidades:
+* Hacer o modificar un pedido: permite al restaurante realizar pedidos a sus proveedores. También será posible modificar o eliminar un pedido en caso de que se realizase de forma incorrecta.
+* Consultar el estado de un pedido: existen tres posibilidades. El pedido puede estar sin procesar, en proceso o realizado.
+* Confirmar que un pedido ha llegado correctamente.
+
+La página principal de los proveedores tendrá las siguientes funcionalidades:
+* Mirar pedidos pendientes: despliega la lista de los pedidos sin procesar en el orden en el que se han realizado.
+* Permite escoger alguno de los pedidos pendientes para empezar a procesarlo. Entonces, el estado del pedido cambia a "en proceso".
+* Confirmar pedido: permite confirmar que un pedido se ha realizado correctamente, cambiando su estado a "realizado".
 
 
