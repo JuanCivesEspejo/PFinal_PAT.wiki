@@ -27,7 +27,84 @@ La página principal de los proveedores tendrá las siguientes funcionalidades:
 * Permite escoger alguno de los pedidos pendientes para empezar a procesarlo. Entonces, el estado del pedido cambia a "en proceso".
 * Confirmar pedido: permite confirmar que un pedido se ha realizado correctamente, cambiando su estado a "realizado".
 
-![image](https://github.com/JuanCivesEspejo/PFinal_PAT/assets/123270221/b9643952-f8e4-49d7-a305-045f6bf901af)
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/assets/123270221/b9643952-f8e4-49d7-a305-045f6bf901af)´
 
+## **Diseño Técnico**
 
+### **Modelo de Base de Datos**
+
+Para el diseño de la base de datos, se tienen los siguientes atributos:
+
+* User_ID: identificador unívoco para cada usuario.
+* Email: correo electrónico del usuario.
+* Password: contraseña del usuario hasheada.
+* Role: indica si un usuario es Restaurante y Proveedor.
+* Name: nombe del usuario.
+* Token_ID: identificador unívoco para cada token.
+* Product_ID: identificador unívoco de cada producto.
+* Product_group: cada producto pertenece a un grupo como carne, vinos, lácteos...
+* Product_name: nombre del producto.
+* Price: precio unitario de cada producto.
+* Total_Price: precio total de un pedido.
+* Order_ID: identificador unívoco de cada pedido.
+* Status: Indica el estado del pedido. 
+* Quantity: Indica la cantidad que se ha pedido de un mismo producto.
+* Order_Date: Indica la fecha en la que se hizo el pedido.
+* Detail_ID: Identifica unívocamente el detalle de un pedido.
+* Detail_Price: Identifica el precio total de un detalle de un pedido.
+
+Asimismo, las restricciones de la base de datos son las siguientes:
+
+1. Cada usuario tiene un único email y ID, que se corresponden biunívocamente.
+2. Cada usuario pertenece a un único rol.
+3. Cada usuario tiene un nombre y una contraseña. Varios usuarios pueden tener el mismo nombre y contraseña.
+4. Cada Token se relaciona con un único usuario biunívocamente.
+5. Cada producto tiene un ID con el que se relaciona biunívocamente. 
+6. Cada producto pertenece a un único grupo y tiene un precio. Este precio puede ser el mismo para varios productos.
+7. Cada producto tiene un nombre.
+8. Cada producto tiene un proveedor que se encarga de su suministro. Varios productos pueden estar asociados a un mismo proveedor.
+9. Para cada pedido, se quiere guardar el restaurante que lo realizó, la fecha en la que se hizo el pedido y el precio total. 
+10. Puesto que en un mismo pedido intervienen varios proveedores, será necesario crear detalles de cada pedido. El detalle de cada pedido tiene un identificador unívoco.
+11. Cada detalle registra un único producto, la cantidad pedida de ese producto, el precio total de esta cantidad y el proveedor que se encarga de realizar ese pedido.
+12. Además, en cada detalle, se registra el estado del pedido para la parte del pedido correspondiente. Es decir, si el producto X del pedido Y se esta realizando, se ha realizado o esta pendiente de realizarse.
+
+Teniendo en cuenta las anteriores restricciones y atributos, la base de datos contendrá las siguientes tablas:
+
+#### **Tabla de ususarios:**
+Contiene información acerca de:
+* User_ID: identificador del usuario. Será primary key.
+* Email: correo electrónico del usuario.
+* Password: contraseña hasheada.
+* Role: rol del usuario (restaurante o proveedor).
+* Name: Nombre del usuario.
+
+#### **Tabla de tokens:**
+Contiene información acerca de:
+* Token_ID: identificador de cada token. Será primary key.
+* AppUser: usuario asociado a un token. Será foreign key con la tabla usuarios. 
+
+#### **Tabla de productos:**
+Contiene información acerca de:
+* Product_ID: identificador de un producto. Será primary key.
+* Product_group: grupo al que pertenece el producto.
+* Product_name: nombre del producto.
+* Price: precio unitario del producto.
+* AppUser: proveedor que suministra el producto. Será foreign key con la tabla usuarios.
+
+#### **Tabla de pedidos:**
+Contiene información acerca de:
+* Order_ID: identificador de cada pedido. Será primary key.
+* AppUser: restaurante que realizó el pedido. Será foreign key con la tabla usuarios.
+* Order_Date: fecha en la que se hizo el pedido.
+* Total_Price: precio total del pedido.
+
+#### **Tabla de detalles del pedidio:**
+Contiene información acerca de:
+Detail_ID: Identificador único para cada detalle del pedido.
+Order_ID: Relación con el pedido (Orders).
+Product_ID: Relación con el producto (Products).
+Quantity: Cantidad pedida del producto.
+Total_Price: Precio total de la cantidad pedida.
+Provider_ID: Relación con el proveedor (Users) que realiza el pedido.
+Status: Estado del pedido (Pendiente, En proceso, Realizado).
 
