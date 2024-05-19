@@ -100,11 +100,11 @@ Contiene información acerca de:
 
 #### **Tabla de detalles del pedidio:**
 Contiene información acerca de:
-Detail_ID: Identificador único para cada detalle del pedido.
-Order_ID: Relación con el pedido (Orders).
-Product_ID: Relación con el producto (Products).
-Quantity: Cantidad pedida del producto.
-Total_Price: Precio total de la cantidad pedida.
-Provider_ID: Relación con el proveedor (Users) que realiza el pedido.
-Status: Estado del pedido (Pendiente, En proceso, Realizado).
+* Detail_ID: identificador de detalle del pedido. Será primary key.
+* Order: pedido asociado al detalle. Será foreign key con la tabla pedidos.
+* Product: producto asociado al detalle. Será foreign key con la tabla productos.
+* Quantity: cantidad pedida del producto.
+* Detail_Price: precio del detalle de la cantidad pedida.
+* AppUser: proveedor que realiza el pedido. Será foreign key con la tabla usuarios.
+* Status: estado del pedido (Pendiente, En proceso, Realizado).
 
