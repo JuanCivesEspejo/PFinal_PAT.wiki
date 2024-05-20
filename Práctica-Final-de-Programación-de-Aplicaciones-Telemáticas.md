@@ -153,3 +153,7 @@ Si entramos como proveedor (en este caso el proveedor carnes@email.com) podemos 
 ![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/provedor.JPG)
 
 ## **Resultado de cada iteración**
+##### **Primera iteración**
+La primera iteración de este trabajo consistió en realizar el funcionamiento del login de la página, comprobando que se puede realizar el inicio de sesión de cada usuario de la base de datos. En esta iteración se completó tanto la parte del frontend como el backend. Es importante mencionar que el inicio de sesión lleva al usuario a la página de información será diferente para restaurantes y proveedores, pues no se visualizará lo mismo en cada uno de los roles. 
+##### **Segunda iteración**
+La segunda iteración, una vez conseguida la lógica de los distintos usuarios, consistió en la implementación de las funcionalidades completas de la página web. Se empezó por crear el registro de restaurantes, de tal forma que distintos restaurantes puedan crear un usuario y realizar pedidos desde nuestra página. Acto seguido, se diseñó la página de restaurantes, frontend y backend, desde la que se pueden realizar pedidos y ver el historial de los pedidos que ha realizado el restaurante, con su fecha y su precio total. Por otro lado, se diseñó la página de proveedores, desde que cada proveedor puede observar los pedidos que ha recibido, con el restaurante que realizó el pedido, el producto, la cantidad y el precio. Por último, se ha diseñado las páginas adicionales, como el contacto o el cómo funciona.
