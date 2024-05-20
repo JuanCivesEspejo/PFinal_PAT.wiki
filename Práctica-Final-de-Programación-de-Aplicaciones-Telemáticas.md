@@ -121,17 +121,35 @@ Contiene información acerca de:
 ## Manual del usuario
 
 Lo primero que hará el usuario es entrar en la página, con lo que se encontrará con la portada principal que podemos ver en la siguiente imagen:
-![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/iniciar.JPG)
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/index.JPG)
+
 Como se ve en la imagen, hay distintas secciones. La primera siendo el inicio (donde nos encontramos), la siguiente es el "cómo funciona" el cual nos proporciona una breve explicación de como funciona la página, como se puede ver en la siguiente imagen:
 foto como funciona
+
 Luego también hay un sector en el cual podemos ver los datos de contacto, pensado principalmente para que los proveedores se puedan poner en contacto con nosotros para que les añadamos a la base de datos. 
-foto contacto 
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/contacto.JPG)
+
 Aparte de esto ya pasamos al login y al registrarse. En el apartado de registrarse simplemente completaremos la información que nos pide para crear una cuenta como se puede ver a continuación: 
-foto registro
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/registro.JPG)
+
 Una vez nos registramos nos llevará directos al login donde introduciremos nuestras credenciales. En este caso se hará el login con el restaurante caprichosa que ya viene incluida en la base de datos.
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/iniciar.JPG)
+
 Una vez iniciada sesión nos aparece el interfaz pensado para restaurantes donde podemos hacer el pedido:
-foto registro. 
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/restaurante.JPG)
+
 Con el botón de actualizar pedido podemos ver como se actualiza la tabla con todos los pedidos que ha hecho el restaurante.
+Y además por otro lado se ha creado una cuenta aparte del restaurante "jpardods" que también hará unos pedidos:
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/restaurante_juan.JPG)
+
 Si entramos como proveedor (en este caso el proveedor carnes@email.com) podemos ver todos los pedidos que nos han realizado, y que restaurantes son como se puede ver en la siguiente imagen: 
+
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/proveedor.JPG)
 
 ## **Resultado de cada iteración**
