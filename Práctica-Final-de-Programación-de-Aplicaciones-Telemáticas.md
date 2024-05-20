@@ -132,6 +132,6 @@ Una vez nos registramos nos llevará directos al login donde introduciremos nues
 Una vez iniciada sesión nos aparece el interfaz pensado para restaurantes donde podemos hacer el pedido:
 foto registro. 
 Con el botón de actualizar pedido podemos ver como se actualiza la tabla con todos los pedidos que ha hecho el restaurante.
-Si entramos como proveedor (en este caso el proveedor Carne@email.com) podemos ver todos los pedidos que nos han realizado, y que restaurantes son como se puede ver en la siguiente imagen: 
+Si entramos como proveedor (en este caso el proveedor carnes@email.com) podemos ver todos los pedidos que nos han realizado, y que restaurantes son como se puede ver en la siguiente imagen: 
 
 ## **Resultado de cada iteración**
