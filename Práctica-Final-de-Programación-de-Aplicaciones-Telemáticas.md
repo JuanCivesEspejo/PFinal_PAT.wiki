@@ -150,6 +150,6 @@ Y además por otro lado se ha creado una cuenta aparte del restaurante "jpardods
 
 Si entramos como proveedor (en este caso el proveedor carnes@email.com) podemos ver todos los pedidos que nos han realizado, y que restaurantes son como se puede ver en la siguiente imagen: 
 
-![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/proveedor.JPG)
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/provedor.JPG)
 
 ## **Resultado de cada iteración**
