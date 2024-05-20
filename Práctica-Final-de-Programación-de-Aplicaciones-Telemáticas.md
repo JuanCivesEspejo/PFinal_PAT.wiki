@@ -118,4 +118,6 @@ Contiene información acerca de:
 |DELETE|"/api/users/me"|Este método elimina el perfil del usuario.|NO CONTENT, UNAUTHORIZED|
 |GET|"/api/orders/restaurant"/{clientEmail}"|Este método nos devuelve la lista de pedidos realizado por el email .|OK|
 
+## Manual del usuario
+
 ## **Resultado de cada iteración**
