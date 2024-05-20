@@ -120,4 +120,18 @@ Contiene información acerca de:
 
 ## Manual del usuario
 
+Lo primero que hará el usuario es entrar en la página, con lo que se encontrará con la portada principal que podemos ver en la siguiente imagen:
+foto inicio
+Como se ve en la imagen, hay distintas secciones. La primera siendo el inicio (donde nos encontramos), la siguiente es el "cómo funciona" el cual nos proporciona una breve explicación de como funciona la página, como se puede ver en la siguiente imagen:
+foto como funciona
+Luego también hay un sector en el cual podemos ver los datos de contacto, pensado principalmente para que los proveedores se puedan poner en contacto con nosotros para que les añadamos a la base de datos. 
+foto contacto 
+Aparte de esto ya pasamos al login y al registrarse. En el apartado de registrarse simplemente completaremos la información que nos pide para crear una cuenta como se puede ver a continuación: 
+foto registro
+Una vez nos registramos nos llevará directos al login donde introduciremos nuestras credenciales. En este caso se hará el login con el restaurante caprichosa que ya viene incluida en la base de datos.
+Una vez iniciada sesión nos aparece el interfaz pensado para restaurantes donde podemos hacer el pedido:
+foto registro. 
+Con el botón de actualizar pedido podemos ver como se actualiza la tabla con todos los pedidos que ha hecho el restaurante.
+Si entramos como proveedor (en este caso el proveedor Carne@email.com) podemos ver todos los pedidos que nos han realizado, y que restaurantes son como se puede ver en la siguiente imagen: 
+
 ## **Resultado de cada iteración**
