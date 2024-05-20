@@ -120,3 +120,5 @@ Contiene información acerca de:
 |GET|"/api/users/me"|Este método devuelve el perfil del usuario.|OK, UNAUTHORIZED|
 |PUT|"/api/users/me"|Este método actualiza el perfil del usuario.|OK, UNAUTHORIZED|
 |DELETE|"/api/users/me"|Este método elimina el perfil del usuario.|NO CONTENT, UNAUTHORIZED|
+
+## **Resultado de cada iteración**
