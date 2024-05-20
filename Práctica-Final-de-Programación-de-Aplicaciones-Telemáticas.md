@@ -121,7 +121,7 @@ Contiene información acerca de:
 ## Manual del usuario
 
 Lo primero que hará el usuario es entrar en la página, con lo que se encontrará con la portada principal que podemos ver en la siguiente imagen:
-foto inicio
+![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/iniciar.JPG)
 Como se ve en la imagen, hay distintas secciones. La primera siendo el inicio (donde nos encontramos), la siguiente es el "cómo funciona" el cual nos proporciona una breve explicación de como funciona la página, como se puede ver en la siguiente imagen:
 foto como funciona
 Luego también hay un sector en el cual podemos ver los datos de contacto, pensado principalmente para que los proveedores se puedan poner en contacto con nosotros para que les añadamos a la base de datos. 
