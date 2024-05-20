@@ -108,7 +108,7 @@ Contiene información acerca de:
 * AppUser: proveedor que realiza el pedido. Será foreign key con la tabla usuarios.
 * Status: estado del pedido (Pendiente, En proceso, Realizado).
 
-##Tabla con los endpoints del api rest:
+## Tabla con los endpoints del api rest:
 | Método | Ruta | Descripción | Respuestas           |
 |--------|------|-------------|----------------------|
 | POST   |    "/api/orders"  | Este método crea una orden de pedido.| CREATED, NOT FOUND, BAD REQUEST|
