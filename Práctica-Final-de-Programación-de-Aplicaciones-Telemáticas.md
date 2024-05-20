@@ -27,6 +27,11 @@ La página principal de los proveedores tendrá las siguientes funcionalidades:
 
 ## **Diseño Técnico**
 
+### **Workflow CI/CD**
+Para la integración continua de la aplicación se han diseñado distintos tests que verifiquen las funcionalidades de hacer los pedidos y de las solicitudes de login y register. Siempre que se realicen cambios en la aplicación, se deberán superar estos tests para garantizar que las nuevas funcionalidades no entorpezcan a las anteriores. Esto se ha logrado mediante un archivo maven.yml.
+
+En cuanto al despliegue continuo, cuando los tests se han ejecutado correctamente, se empleará un webhook de github para actualizar el repositorio en Render. Este repositorio de render tiene un Dockerfile que configura un entrono exacto, instalando JAVA, un Sistema Operativo...
+
 ### **Modelo de Base de Datos**
 
 Para el diseño de la base de datos, se tienen los siguientes atributos:
@@ -153,7 +158,8 @@ Si entramos como proveedor (en este caso el proveedor carnes@email.com) podemos 
 ![image](https://github.com/JuanCivesEspejo/PFinal_PAT/blob/main/fotos/provedor.JPG)
 
 ## **Resultado de cada iteración**
-##### **Primera iteración**
+#### **Primera iteración**
 La primera iteración de este trabajo consistió en realizar el funcionamiento del login de la página, comprobando que se puede realizar el inicio de sesión de cada usuario de la base de datos. En esta iteración se completó tanto la parte del frontend como el backend. Es importante mencionar que el inicio de sesión lleva al usuario a la página de información será diferente para restaurantes y proveedores, pues no se visualizará lo mismo en cada uno de los roles. 
-##### **Segunda iteración**
+
+#### **Segunda iteración**
 La segunda iteración, una vez conseguida la lógica de los distintos usuarios, consistió en la implementación de las funcionalidades completas de la página web. Se empezó por crear el registro de restaurantes, de tal forma que distintos restaurantes puedan crear un usuario y realizar pedidos desde nuestra página. Acto seguido, se diseñó la página de restaurantes, frontend y backend, desde la que se pueden realizar pedidos y ver el historial de los pedidos que ha realizado el restaurante, con su fecha y su precio total. Por otro lado, se diseñó la página de proveedores, desde que cada proveedor puede observar los pedidos que ha recibido, con el restaurante que realizó el pedido, el producto, la cantidad y el precio. Por último, se ha diseñado las páginas adicionales, como el contacto o el cómo funciona.
