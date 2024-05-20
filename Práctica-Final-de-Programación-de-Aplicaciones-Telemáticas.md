@@ -70,7 +70,7 @@ Asimismo, las restricciones de la base de datos son las siguientes:
 
 Teniendo en cuenta las anteriores restricciones y atributos, la base de datos contendrá las siguientes tablas:
 
-#### **Tabla de ususarios:**
+#### **Tabla de usuarios:**
 Contiene información acerca de:
 * User_ID: identificador del usuario. Será primary key.
 * Email: correo electrónico del usuario.
